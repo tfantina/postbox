@@ -5,7 +5,7 @@ defmodule Postbox.MixProject do
     [
       app: :postbox,
       version: "0.1.0",
-      elixir: "~> 1.14",
+      elixir: "~> 1.20.5",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
       aliases: aliases(),
@@ -34,14 +34,14 @@ defmodule Postbox.MixProject do
     [
       {:bcrypt_elixir, "~> 3.0"},
       {:dart_sass, "~> 0.5", runtime: Mix.env() == :dev},
-      {:phoenix, "~> 1.7.11"},
-      {:phoenix_ecto, "~> 4.4"},
-      {:ecto_sql, "~> 3.10"},
-      {:postgrex, ">= 0.0.0"},
+      {:phoenix, "~> 1.8.0"},
+      {:phoenix_ecto, "~> 4.7"},
+      {:ecto_sql, "~> 3.14"},
+      {:postgrex, ">= 0.22.4"},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:phoenix_html, "~> 4.0"},
       {:phoenix_live_reload, "~> 1.2", only: :dev},
-      {:phoenix_live_view, "~> 0.20.2"},
+      {:phoenix_live_view, "~> 1.2.13"},
       {:floki, ">= 0.30.0", only: :test},
       {:phoenix_live_dashboard, "~> 0.8.3"},
       {:esbuild, "~> 0.8", runtime: Mix.env() == :dev},
@@ -53,7 +53,7 @@ defmodule Postbox.MixProject do
       {:gettext, "~> 0.20"},
       {:jason, "~> 1.2"},
       {:dns_cluster, "~> 0.1.1"},
-      {:bandit, "~> 1.2"}
+      {:bandit, "~> 1.14.1"}
     ]
   end
 
